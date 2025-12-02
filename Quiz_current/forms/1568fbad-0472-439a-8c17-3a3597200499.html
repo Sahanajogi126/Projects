@@ -1,0 +1,231 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Quiz Form</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                max-width: 800px;
+                margin: 0 auto;
+                padding: 20px;
+                background: #f5f5f5;
+            }
+            .question {
+                background: white;
+                padding: 20px;
+                margin: 20px 0;
+                border-radius: 8px;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .question h3 {
+                margin-top: 0;
+            }
+            .options {
+                margin: 10px 0;
+            }
+            .options label {
+                display: block;
+                padding: 8px;
+                margin: 5px 0;
+                background: #f9f9f9;
+                border-radius: 4px;
+                cursor: pointer;
+            }
+            .options input[type="radio"] {
+                margin-right: 10px;
+            }
+            input[type="text"] {
+                width: 100%;
+                padding: 10px;
+                border: 1px solid #ddd;
+                border-radius: 4px;
+                box-sizing: border-box;
+            }
+            button {
+                background: #6c63ff;
+                color: white;
+                padding: 12px 24px;
+                border: none;
+                border-radius: 8px;
+                cursor: pointer;
+                font-size: 16px;
+                margin-top: 20px;
+            }
+            button:hover {
+                background: #5a52e5;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Quiz Form</h1>
+        <form id="quizForm" onsubmit="submitQuiz(event)">
+    <div class="question"><h3>Question 1: _____, when made for a specific requirement is called a
+software product.</h3><div class="options">
+                <label>
+                    <input type="radio" name="q0" value="Component">
+                    A) Component
+                </label>
+                
+                <label>
+                    <input type="radio" name="q0" value="Factor">
+                    B) Factor
+                </label>
+                
+                <label>
+                    <input type="radio" name="q0" value="Element">
+                    C) Element
+                </label>
+                
+                <label>
+                    <input type="radio" name="q0" value="Software">
+                    D) Software
+                </label>
+                </div></div><div class="question"><h3>Question 2: Software _____ is the product of two words, software, and engineering.</h3><div class="options">
+                <label>
+                    <input type="radio" name="q1" value="Engineering">
+                    A) Engineering
+                </label>
+                
+                <label>
+                    <input type="radio" name="q1" value="Words">
+                    B) Words
+                </label>
+                
+                <label>
+                    <input type="radio" name="q1" value="Software">
+                    C) Software
+                </label>
+                
+                <label>
+                    <input type="radio" name="q1" value="Software">
+                    D) Software
+                </label>
+                </div></div><div class="question"><h3>Question 3: A program is an executable code, which serves some
+computational _____.</h3><div class="options">
+                <label>
+                    <input type="radio" name="q2" value="Purpose">
+                    A) Purpose
+                </label>
+                
+                <label>
+                    <input type="radio" name="q2" value="Factor">
+                    B) Factor
+                </label>
+                
+                <label>
+                    <input type="radio" name="q2" value="Component">
+                    C) Component
+                </label>
+                
+                <label>
+                    <input type="radio" name="q2" value="Aspect">
+                    D) Aspect
+                </label>
+                </div></div><div class="question"><h3>Question 4: _____ is more than just a program code.</h3><div class="options">
+                <label>
+                    <input type="radio" name="q3" value="Software">
+                    A) Software
+                </label>
+                
+                <label>
+                    <input type="radio" name="q3" value="Aspect">
+                    B) Aspect
+                </label>
+                
+                <label>
+                    <input type="radio" name="q3" value="Concept">
+                    C) Concept
+                </label>
+                
+                <label>
+                    <input type="radio" name="q3" value="Factor">
+                    D) Factor
+                </label>
+                </div></div><div class="question"><h3>Question 5: Software is considered to be a collection of executable _____ code,
+associated libraries and documentations.</h3><div class="options">
+                <label>
+                    <input type="radio" name="q4" value="Programming">
+                    A) Programming
+                </label>
+                
+                <label>
+                    <input type="radio" name="q4" value="Collection">
+                    B) Collection
+                </label>
+                
+                <label>
+                    <input type="radio" name="q4" value="Documentations">
+                    C) Documentations
+                </label>
+                
+                <label>
+                    <input type="radio" name="q4" value="Code">
+                    D) Code
+                </label>
+                </div></div>
+            <button type="submit">Submit Quiz</button>
+        </form>
+        
+        <div id="results" style="display:none; margin-top: 30px; padding: 20px; background: white; border-radius: 8px;">
+            <h2>Results</h2>
+            <div id="score"></div>
+            <div id="answers"></div>
+            <div style="margin-top: 20px; text-align: center;">
+                <a href="/" style="display: inline-block; background: linear-gradient(90deg, #6c63ff 0%, #ff63c3 100%);
+                   color: white; padding: 12px 24px; border-radius: 8px; text-decoration: none; 
+                   font-size: 16px; font-weight: 600; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(108, 99, 255, 0.3);"
+                   onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 20px rgba(108, 99, 255, 0.4)';"
+                   onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 15px rgba(108, 99, 255, 0.3)';">
+                    Generate Another Quiz
+                </a>
+            </div>
+        </div>
+        
+        <script>
+            function submitQuiz(event) {
+                event.preventDefault();
+                const form = document.getElementById('quizForm');
+                const formData = new FormData(form);
+                const responses = {};
+                
+                for (let i = 0; i < 5; i++) {
+                    const answer = formData.get(`q${i}`);
+                    if (answer) {
+                        responses[i] = answer;
+                    }
+                }
+                
+                fetch('/api/score', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({
+                        form_id: '1568fbad-0472-439a-8c17-3a3597200499',
+                        responses: responses
+                    })
+                })
+                .then(response => response.json())
+                .then(data => {
+                    document.getElementById('results').style.display = 'block';
+                    document.getElementById('score').innerHTML = 
+                        `<h3>Score: ${data.score}/${data.total} (${data.percentage}%)</h3>`;
+                    
+                    let answersHtml = '<h4>Correct Answers:</h4><ul>';
+                    for (let i in data.correct_answers) {
+                        answersHtml += `<li>Question ${parseInt(i)+1}: ${data.correct_answers[i]}</li>`;
+                    }
+                    answersHtml += '</ul>';
+                    document.getElementById('answers').innerHTML = answersHtml;
+                    
+                    // Scroll to results section
+                    document.getElementById('results').scrollIntoView({ behavior: 'smooth', block: 'start' });
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    alert('Error submitting quiz. Please try again.');
+                });
+            }
+        </script>
+    </body>
+    </html>
+    

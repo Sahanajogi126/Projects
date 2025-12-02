@@ -1,0 +1,335 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Quiz Form</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                max-width: 800px;
+                margin: 0 auto;
+                padding: 20px;
+                background: #f5f5f5;
+            }
+            .question {
+                background: white;
+                padding: 20px;
+                margin: 20px 0;
+                border-radius: 8px;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .question h3 {
+                margin-top: 0;
+            }
+            .options {
+                margin: 10px 0;
+            }
+            .options label {
+                display: block;
+                padding: 8px;
+                margin: 5px 0;
+                background: #f9f9f9;
+                border-radius: 4px;
+                cursor: pointer;
+            }
+            .options input[type="radio"] {
+                margin-right: 10px;
+            }
+            input[type="text"] {
+                width: 100%;
+                padding: 10px;
+                border: 1px solid #ddd;
+                border-radius: 4px;
+                box-sizing: border-box;
+            }
+            button {
+                background: #6c63ff;
+                color: white;
+                padding: 12px 24px;
+                border: none;
+                border-radius: 8px;
+                cursor: pointer;
+                font-size: 16px;
+                margin-top: 20px;
+            }
+            button:hover {
+                background: #5a52e5;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Quiz Form</h1>
+        <form id="quizForm" onsubmit="submitQuiz(event)">
+    <div class="question"><h3>Question 1: Software, when made for a specific requirement is called a
+software _____.</h3><div class="options">
+                <label>
+                    <input type="radio" name="q0" value="Requirement">
+                    A) Requirement
+                </label>
+                
+                <label>
+                    <input type="radio" name="q0" value="Software">
+                    B) Software
+                </label>
+                
+                <label>
+                    <input type="radio" name="q0" value="Software">
+                    C) Software
+                </label>
+                
+                <label>
+                    <input type="radio" name="q0" value="Product">
+                    D) Product
+                </label>
+                </div></div><div class="question"><h3>Question 2: Software is more than just a program _____.</h3><div class="options">
+                <label>
+                    <input type="radio" name="q1" value="Code">
+                    A) Code
+                </label>
+                
+                <label>
+                    <input type="radio" name="q1" value="Factor">
+                    B) Factor
+                </label>
+                
+                <label>
+                    <input type="radio" name="q1" value="Aspect">
+                    C) Aspect
+                </label>
+                
+                <label>
+                    <input type="radio" name="q1" value="Concept">
+                    D) Concept
+                </label>
+                </div></div><div class="question"><h3>Question 3: (1) the application of a systematic, disciplined, quantifiable approach to the _____,
+operation and maintenance of software; that is, the application of engineering to software.</h3><div class="options">
+                <label>
+                    <input type="radio" name="q2" value="Application">
+                    A) Application
+                </label>
+                
+                <label>
+                    <input type="radio" name="q2" value="Operation">
+                    B) Operation
+                </label>
+                
+                <label>
+                    <input type="radio" name="q2" value="Development">
+                    C) Development
+                </label>
+                
+                <label>
+                    <input type="radio" name="q2" value="Software">
+                    D) Software
+                </label>
+                </div></div><div class="question"><h3>Question 4: A program is an executable _____, which serves some
+computational purpose.</h3><div class="options">
+                <label>
+                    <input type="radio" name="q3" value="Factor">
+                    A) Factor
+                </label>
+                
+                <label>
+                    <input type="radio" name="q3" value="Code">
+                    B) Code
+                </label>
+                
+                <label>
+                    <input type="radio" name="q3" value="Aspect">
+                    C) Aspect
+                </label>
+                
+                <label>
+                    <input type="radio" name="q3" value="Component">
+                    D) Component
+                </label>
+                </div></div><div class="question"><h3>Question 5: Engineering on the other _____, is all about developing products, using well-defined, scientific
+principles and methods.</h3><div class="options">
+                <label>
+                    <input type="radio" name="q4" value="Products">
+                    A) Products
+                </label>
+                
+                <label>
+                    <input type="radio" name="q4" value="Hand">
+                    B) Hand
+                </label>
+                
+                <label>
+                    <input type="radio" name="q4" value="Principles">
+                    C) Principles
+                </label>
+                
+                <label>
+                    <input type="radio" name="q4" value="Methods">
+                    D) Methods
+                </label>
+                </div></div><div class="question"><h3>Question 6: Software is considered to be a collection of executable programming _____,
+associated libraries and documentations.</h3><div class="options">
+                <label>
+                    <input type="radio" name="q5" value="Code">
+                    A) Code
+                </label>
+                
+                <label>
+                    <input type="radio" name="q5" value="Documentations">
+                    B) Documentations
+                </label>
+                
+                <label>
+                    <input type="radio" name="q5" value="Programming">
+                    C) Programming
+                </label>
+                
+                <label>
+                    <input type="radio" name="q5" value="Collection">
+                    D) Collection
+                </label>
+                </div></div><div class="question"><h3>Question 7: Software _____ is the product of two words, software, and engineering.</h3><div class="options">
+                <label>
+                    <input type="radio" name="q6" value="Engineering">
+                    A) Engineering
+                </label>
+                
+                <label>
+                    <input type="radio" name="q6" value="Software">
+                    B) Software
+                </label>
+                
+                <label>
+                    <input type="radio" name="q6" value="Software">
+                    C) Software
+                </label>
+                
+                <label>
+                    <input type="radio" name="q6" value="Words">
+                    D) Words
+                </label>
+                </div></div><div class="question"><h3>Question 8: The outcome of software
+engineering is an efficient and reliable software _____.</h3><div class="options">
+                <label>
+                    <input type="radio" name="q7" value="Engineering">
+                    A) Engineering
+                </label>
+                
+                <label>
+                    <input type="radio" name="q7" value="Product">
+                    B) Product
+                </label>
+                
+                <label>
+                    <input type="radio" name="q7" value="Software">
+                    C) Software
+                </label>
+                
+                <label>
+                    <input type="radio" name="q7" value="Software">
+                    D) Software
+                </label>
+                </div></div><div class="question"><h3>Question 9: Software _____ is an engineering branch associated with development of software product
+using well-defined scientific principles, methods and procedures.</h3><div class="options">
+                <label>
+                    <input type="radio" name="q8" value="Engineering">
+                    A) Engineering
+                </label>
+                
+                <label>
+                    <input type="radio" name="q8" value="Procedures">
+                    B) Procedures
+                </label>
+                
+                <label>
+                    <input type="radio" name="q8" value="Branch">
+                    C) Branch
+                </label>
+                
+                <label>
+                    <input type="radio" name="q8" value="Software">
+                    D) Software
+                </label>
+                </div></div><div class="question"><h3>Question 10: (2) the study of approaches as in the above _____.</h3><div class="options">
+                <label>
+                    <input type="radio" name="q9" value="Element">
+                    A) Element
+                </label>
+                
+                <label>
+                    <input type="radio" name="q9" value="Statement">
+                    B) Statement
+                </label>
+                
+                <label>
+                    <input type="radio" name="q9" value="Concept">
+                    C) Concept
+                </label>
+                
+                <label>
+                    <input type="radio" name="q9" value="Factor">
+                    D) Factor
+                </label>
+                </div></div>
+            <button type="submit">Submit Quiz</button>
+        </form>
+        
+        <div id="results" style="display:none; margin-top: 30px; padding: 20px; background: white; border-radius: 8px;">
+            <h2>Results</h2>
+            <div id="score"></div>
+            <div id="answers"></div>
+            <div style="margin-top: 20px; text-align: center;">
+                <a href="/" style="display: inline-block; background: linear-gradient(90deg, #6c63ff 0%, #ff63c3 100%);
+                   color: white; padding: 12px 24px; border-radius: 8px; text-decoration: none; 
+                   font-size: 16px; font-weight: 600; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(108, 99, 255, 0.3);"
+                   onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 20px rgba(108, 99, 255, 0.4)';"
+                   onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 15px rgba(108, 99, 255, 0.3)';">
+                    Generate Another Quiz
+                </a>
+            </div>
+        </div>
+        
+        <script>
+            function submitQuiz(event) {
+                event.preventDefault();
+                const form = document.getElementById('quizForm');
+                const formData = new FormData(form);
+                const responses = {};
+                
+                for (let i = 0; i < 10; i++) {
+                    const answer = formData.get(`q${i}`);
+                    if (answer) {
+                        responses[i] = answer;
+                    }
+                }
+                
+                fetch('/api/score', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({
+                        form_id: '7b89cc34-ff42-440a-9911-2151ad3cf91b',
+                        responses: responses
+                    })
+                })
+                .then(response => response.json())
+                .then(data => {
+                    document.getElementById('results').style.display = 'block';
+                    document.getElementById('score').innerHTML = 
+                        `<h3>Score: ${data.score}/${data.total} (${data.percentage}%)</h3>`;
+                    
+                    let answersHtml = '<h4>Correct Answers:</h4><ul>';
+                    for (let i in data.correct_answers) {
+                        answersHtml += `<li>Question ${parseInt(i)+1}: ${data.correct_answers[i]}</li>`;
+                    }
+                    answersHtml += '</ul>';
+                    document.getElementById('answers').innerHTML = answersHtml;
+                    
+                    // Scroll to results section
+                    document.getElementById('results').scrollIntoView({ behavior: 'smooth', block: 'start' });
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    alert('Error submitting quiz. Please try again.');
+                });
+            }
+        </script>
+    </body>
+    </html>
+    

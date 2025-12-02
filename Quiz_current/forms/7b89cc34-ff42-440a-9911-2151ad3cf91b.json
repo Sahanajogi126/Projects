@@ -1,0 +1,115 @@
+{
+  "form_id": "7b89cc34-ff42-440a-9911-2151ad3cf91b",
+  "questions": [
+    {
+      "type": "MCQ",
+      "question": "Software, when made for a specific requirement is called a\nsoftware _____.",
+      "options": [
+        "Requirement",
+        "Software",
+        "Software",
+        "Product"
+      ],
+      "answer": "Product"
+    },
+    {
+      "type": "MCQ",
+      "question": "Software is more than just a program _____.",
+      "options": [
+        "Code",
+        "Factor",
+        "Aspect",
+        "Concept"
+      ],
+      "answer": "Code"
+    },
+    {
+      "type": "MCQ",
+      "question": "(1) the application of a systematic, disciplined, quantifiable approach to the _____,\noperation and maintenance of software; that is, the application of engineering to software.",
+      "options": [
+        "Application",
+        "Operation",
+        "Development",
+        "Software"
+      ],
+      "answer": "Development"
+    },
+    {
+      "type": "MCQ",
+      "question": "A program is an executable _____, which serves some\ncomputational purpose.",
+      "options": [
+        "Factor",
+        "Code",
+        "Aspect",
+        "Component"
+      ],
+      "answer": "Code"
+    },
+    {
+      "type": "MCQ",
+      "question": "Engineering on the other _____, is all about developing products, using well-defined, scientific\nprinciples and methods.",
+      "options": [
+        "Products",
+        "Hand",
+        "Principles",
+        "Methods"
+      ],
+      "answer": "Hand"
+    },
+    {
+      "type": "MCQ",
+      "question": "Software is considered to be a collection of executable programming _____,\nassociated libraries and documentations.",
+      "options": [
+        "Code",
+        "Documentations",
+        "Programming",
+        "Collection"
+      ],
+      "answer": "Code"
+    },
+    {
+      "type": "MCQ",
+      "question": "Software _____ is the product of two words, software, and engineering.",
+      "options": [
+        "Engineering",
+        "Software",
+        "Software",
+        "Words"
+      ],
+      "answer": "Engineering"
+    },
+    {
+      "type": "MCQ",
+      "question": "The outcome of software\nengineering is an efficient and reliable software _____.",
+      "options": [
+        "Engineering",
+        "Product",
+        "Software",
+        "Software"
+      ],
+      "answer": "Product"
+    },
+    {
+      "type": "MCQ",
+      "question": "Software _____ is an engineering branch associated with development of software product\nusing well-defined scientific principles, methods and procedures.",
+      "options": [
+        "Engineering",
+        "Procedures",
+        "Branch",
+        "Software"
+      ],
+      "answer": "Engineering"
+    },
+    {
+      "type": "MCQ",
+      "question": "(2) the study of approaches as in the above _____.",
+      "options": [
+        "Element",
+        "Statement",
+        "Concept",
+        "Factor"
+      ],
+      "answer": "Statement"
+    }
+  ]
+}
